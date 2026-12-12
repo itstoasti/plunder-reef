@@ -1,0 +1,6 @@
+# app-ads.txt for Plunder Reef.
+# Replace the line below with the exact line AdMob gives you:
+# AdMob → Apps → View all apps → app-ads.txt → How to set up app-ads.txt.
+# It looks like: google.com, pub-0000000000000000, DIRECT, (and an id Google adds)
+# Then delete the # at the start of it.
+# google.com, pub-0000000000000000, DIRECT
